@@ -1,0 +1,1 @@
+`synthetic_farmers.csv` contains 400 fictional farm records generated with a fixed random seed. The records are synthetic and do not represent real farmers, farms, locations, or any employer dataset. Regenerate them with `python -m src.generate_data`.

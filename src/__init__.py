@@ -1,0 +1,1 @@
+"""Farmer readiness scoring demo."""

@@ -1,0 +1,8 @@
+{
+  "crop_type": 0.15,
+  "soil_condition": 0.15,
+  "water_source": 0.20,
+  "fertilizer_practice": 0.15,
+  "annual_revenue_band_inr": 0.15,
+  "automation_level": 0.20
+}
