@@ -5,7 +5,17 @@
 [![Explainable AI (XAI)](https://img.shields.io/badge/explainability-feature%20attribution-blueviolet.svg)](#explainability--decision-guardrails)
 [![Tests: 14/14 Passed](https://img.shields.io/badge/tests-14%2F14%20passed-success.svg)](#test-suite--quality-engineering)
 
-A production-grade agricultural data analytics and segmentation engine designed to assess farm readiness for smart-farming solutions. Built for enterprise reliability, it features dual-mode execution (Strict vs. Quarantine), mathematical explainability (point contribution decomposition), targeted agronomic action recommendations, and statistically realistic multivariate data generation.
+A production-grade agricultural data analytics and segmentation engine designed to assess farm readiness for smart-farming solutions. Built as a sanitized, reproducible Python methodology demo inspired by work at Navy Blue Energy Labs, it features dual-mode execution (Strict vs. Quarantine), mathematical explainability (point contribution decomposition), targeted agronomic action recommendations, and statistically realistic synthetic data generation.
+
+> **Data & Scope Disclosure:** `data/synthetic_farmers.csv` is 100% synthetic (400 fictional farm records). No employer farmer PII or field data is included.
+
+---
+
+## 🎯 Business Problem & Findings (Synthetic Demo Output)
+
+- **Problem:** Field/sales teams needed a transparent way to score farmer readiness for precision-agriculture adoption and identify the primary gap (water, fertilizer, or automation) to pitch per farmer.
+- **Method:** Deterministic weighted scoring rubric (`0–100` Readiness Index) across 6 variables (`water_source` 20%, `automation_level` 20%, `crop_type` 15%, `soil_condition` 15%, `fertilizer_practice` 15%, `annual_revenue_band_inr` 15%) with threshold segmentation (`<40` Resistant, `40–69.9` Undecided, `>=70` High readiness).
+- **Synthetic Benchmark Findings (400 synthetic records, `outputs/segment_summary.csv`):** Average readiness `59.9`; `109` High readiness (`27.3%`), `260` Undecided (`65.0%`), `31` Resistant (`7.8%`); top priority gaps: `automation` (`220`), `water` (`106`), `fertilizer` (`74`). *(Impact on live conversion: **NOT MEASURED**.)*
 
 ---
 
